@@ -1,2 +1,3 @@
-# rapid-music-streaming-dd86
-Automated issue comment bot repository
+# Rapid Music Streaming Dd86
+
+Automated issue comment bot repository.
